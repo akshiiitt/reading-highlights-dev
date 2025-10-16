@@ -1,0 +1,26 @@
+/* Quick Highlights - minimal toast styles */
+#qh-toast-root {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2147483647;
+  pointer-events: none;
+}
+.qh-toast {
+  font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+  background: #111827; /* gray-900 */
+  color: #fff;
+  padding: 10px 12px;
+  margin-top: 8px;
+  border-radius: 10px;
+  box-shadow: 0 10px 15px -3px rgba(0,0,0,0.2),0 4px 6px -4px rgba(0,0,0,0.2);
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity .2s ease, transform .2s ease;
+  pointer-events: all;
+  font-size: 13px;
+}
+.qh-toast.show { opacity: 1; transform: translateY(0); }
+.qh-success { background: #065f46; } /* emerald-800 */
+.qh-error { background: #7f1d1d; }   /* red-900 */
+.qh-link { color: #93c5fd; margin-left: 8px; text-decoration: underline; }

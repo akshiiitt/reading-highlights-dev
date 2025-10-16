@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quick Highlights</title>
+    <style>
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; margin: 12px; }
+      .row { display:flex; gap:8px; align-items:center; }
+      button { padding:8px 10px; border-radius:8px; border:1px solid #d1d5db; background:#111827; color:#fff; cursor:pointer; }
+      button:disabled { opacity:.6; cursor:not-allowed; }
+      a { color:#2563eb; text-decoration:none; }
+      a:hover { text-decoration:underline; }
+      .muted { color:#6b7280; font-size:12px; }
+      .section { margin-top:8px; }
+    </style>
+  </head>
+  <body>
+    <div class="row">
+      <button id="saveBtn" title="Save selected text (Alt+S)">Save selection</button>
+      <a id="openLink" href="#" target="_blank" rel="noreferrer noopener">Open page notes</a>
+    </div>
+    <div class="section muted" id="status"></div>
+    <div class="section"><a href="#" id="optionsLink">Options</a></div>
+    <script src="popup.js"></script>
+  </body>
+</html>

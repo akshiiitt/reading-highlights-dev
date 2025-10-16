@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Quick Highlights",
+  "version": "1.0",
+  "description": "Save text selections while reading for easy revision later",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "contextMenus"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["highlight.css"]
+    }
+  ],
+  "host_permissions": [
+    "https://api.github.com/*"
+  ],
+  "commands": {
+    "save-selection": {
+      "suggested_key": {
+        "default": "Alt+S"
+      },
+      "description": "Save selected text to GitHub notes"
+    }
+  }
+}

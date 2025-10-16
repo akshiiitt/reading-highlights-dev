@@ -1,0 +1,79 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quick Highlights – Options</title>
+    <style>
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; margin: 16px; max-width: 720px; }
+      label { display:block; font-size:12px; color:#374151; margin-top:12px; }
+      input { width:100%; padding:8px; border-radius:8px; border:1px solid #d1d5db; margin-top:4px; }
+      .row { display:grid; grid-template-columns: 1fr 1fr; gap:12px; }
+      button { padding:10px 12px; border-radius:8px; border:1px solid #d1d5db; background:#111827; color:#fff; cursor:pointer; margin-top:16px; }
+      .muted { color:#6b7280; font-size:12px; }
+      .success { color:#065f46; }
+      .error { color:#7f1d1d; }
+      .right { float:right; }
+    </style>
+  </head>
+  <body>
+    <h2>Quick Highlights – Options</h2>
+    <p class="muted">Enter your GitHub settings. Use a fine-grained PAT with repository contents: read/write.</p>
+
+    <label>GitHub Token
+      <input id="token" type="password" placeholder="ghp_..." />
+    </label>
+
+    <div class="row">
+      <div>
+        <label>Owner
+          <input id="owner" type="text" placeholder="your-username-or-org" />
+        </label>
+      </div>
+      <div>
+        <label>Repo
+          <input id="repo" type="text" placeholder="highlights-notes" />
+        </label>
+      </div>
+    </div>
+
+    <div class="row">
+      <div>
+        <label>Branch
+          <input id="branch" type="text" value="main" />
+        </label>
+      </div>
+      <div>
+        <label>Root Folder
+          <input id="rootFolder" type="text" value="notes" />
+        </label>
+      </div>
+    </div>
+
+    <div class="row">
+      <div>
+        <label>Commit Name (optional)
+          <input id="commitName" type="text" placeholder="Quick Highlights" />
+        </label>
+      </div>
+      <div>
+        <label>Commit Email (optional)
+          <input id="commitEmail" type="email" placeholder="noreply@example.com" />
+        </label>
+      </div>
+    </div>
+
+    <label>Commit Message Prefix
+      <input id="commitMessagePrefix" type="text" value="chore(highlight):" />
+    </label>
+
+    <div>
+      <button id="saveBtn">Save</button>
+      <button id="testBtn" class="right">Test Connection</button>
+    </div>
+
+    <p id="status" class="muted"></p>
+
+    <script src="options.js"></script>
+  </body>
+</html>
