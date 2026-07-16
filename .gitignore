@@ -1,0 +1,17 @@
+# OS Metadata
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE and Editor Configs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Temporary logs
+*.log
+npm-debug.log*
